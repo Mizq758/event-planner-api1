@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "3b72c995-8b02-490d-92b8-87f3828ef99b",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "id": "0da0b4c1-110f-4936-852e-0a252fdfb9f9",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Events API",
+      "id": "e3127007-1cd7-4b07-8a46-2091be932bd6",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": [
+        {
+          "id": "6564cdd0-8e22-4d3f-bbce-029fd2efe4b6",
+          "name": "Register",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [],
+          "cookie": [],
+          "responseTime": "2026-02-24T08:43:04.356Z",
+          "body": null
+        },
+        {
+          "id": "4b97b5f6-2bdd-4c54-bd09-a863b5b2da14",
+          "name": "Login",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [],
+          "cookie": [],
+          "responseTime": "2026-02-24T08:44:15.316Z",
+          "body": null
+        }
+      ]
+    }
+  ]
+}
